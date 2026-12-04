@@ -1,9 +1,221 @@
-<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Accueil – Awix</title><link rel="stylesheet" href="style.css"></head><body><header><img src="icon.png" alt="Awix"><h1>Awix</h1><p>Gestion personnelle et professionnelle des finances et du temps</p><nav><a href="index.html">Accueil</a><a href="privacy.html">Confidentialité</a><a href="terms.html">Conditions</a></nav></header><main><h2>Votre argent et votre temps, au même endroit</h2>
-<p>Awix est une application mobile qui vous aide à suivre vos <strong>dépenses et revenus</strong>, gérer vos <strong>budgets</strong>, planifier vos <strong>rendez-vous</strong> et vos <strong>tâches</strong>, et exporter vos rapports en PDF, Excel ou CSV.</p>
-<h2>Vos données restent chez vous</h2>
-<p>Awix fonctionne <strong>hors ligne</strong> : toutes vos données sont enregistrées sur votre téléphone. Vous pouvez, si vous le souhaitez, sauvegarder une copie dans le dossier privé d'Awix sur votre propre Google Drive, puis la restaurer sur un autre appareil.</p>
-<div class="card"><strong>Un projet digital ?</strong> Je suis disponible pour en discuter : <a href="mailto:mfrijoseph@gmail.com">mfrijoseph@gmail.com</a> · <a href="https://www.linkedin.com/in/mfrijoseph/">LinkedIn</a> · <a href="https://www.facebook.com/mfrijoseph">Facebook</a></div>
-<h2>Informations légales</h2>
-<p><a href="privacy.html">Politique de confidentialité</a> · <a href="terms.html">Conditions d'utilisation</a></p>
-<p>Awix est conçu par Joseph FRI – Dev, Intégrateur de Solutions digitales | DBA • Data • IA.</p>
-</main><footer>© 2026 Awix – Joseph FRI · <a href="mailto:mfrijoseph@gmail.com">mfrijoseph@gmail.com</a></footer></body></html>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Awix – Vos finances, votre agenda et vos tâches, au même endroit</title>
+<meta name="description" content="Awix : l'application mobile qui réunit suivi des dépenses et revenus, budgets avec alertes, rendez-vous, tâches et rapports. Fonctionne hors ligne, vos données restent sur votre téléphone.">
+<meta property="og:title" content="Awix – Finances, agenda et tâches au même endroit">
+<meta property="og:description" content="Dépenses, revenus, budgets, rendez-vous, tâches et rapports. Hors ligne, sécurisé par PIN et biométrie, sauvegarde facultative sur Google Drive.">
+<meta property="og:image" content="icon.png">
+<meta name="theme-color" content="#0f172a">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="home.css">
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <a class="brand" href="#top"><img src="icon.png" alt="">Awix</a>
+  <nav>
+    <a class="h" href="#fonctions">Fonctionnalités</a>
+    <a class="h" href="#apercu">Aperçu</a>
+    <a class="h" href="#pourquoi">Pourquoi Awix</a>
+    <a class="h" href="#faq">Questions</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</div></header>
+
+<!-- HÉROS -->
+<div class="hero" id="top"><div class="wrap">
+  <div>
+    <h1>Votre argent, votre agenda et vos tâches <em>enfin au même endroit</em></h1>
+    <p class="lead">Awix est l'application mobile qui vous aide à savoir où va votre argent, à respecter vos budgets et à ne plus rien oublier. Elle marche sans internet et vos données restent chez vous.</p>
+    <div class="btns">
+      <a class="btn p" href="#contact">Obtenir Awix</a>
+      <a class="btn s" href="#fonctions">Découvrir les fonctionnalités</a>
+    </div>
+    <div class="badges"><span>📴 Fonctionne hors ligne</span><span>🔒 PIN &amp; biométrie</span><span>🚫 Aucune publicité</span><span>🇨🇮 Pensée pour le F CFA</span></div>
+  </div>
+  <div class="ph"><div class="scr">
+    <div class="sb"><span>9:41</span><span>●●● ▮</span></div>
+    <div class="ttl">Bonjour, Joseph 👋</div>
+    <div class="body">
+      <div class="hd"><small>Solde du mois</small><div class="big">482 500 F CFA</div>
+        <div class="row2"><div class="mini">Revenus<b>750 000</b></div><div class="mini">Dépenses<b>267 500</b></div></div></div>
+      <div class="sect">Dernières opérations</div>
+      <div class="li"><div class="d" style="background:#fef3c7">🍽️</div><div class="t"><b>Nourriture</b><span>Aujourd'hui</span></div><span class="neg">−12 500</span></div>
+      <div class="li"><div class="d" style="background:#dbeafe">🚗</div><div class="t"><b>Transport</b><span>Hier</span></div><span class="neg">−4 000</span></div>
+      <div class="li"><div class="d" style="background:#d1fae5">💼</div><div class="t"><b>Freelance</b><span>Lun. 1 déc.</span></div><span class="pos">+150 000</span></div>
+      <div class="li"><div class="d" style="background:#e0e7ff">📺</div><div class="t"><b>Abonnements</b><span>30 nov.</span></div><span class="neg">−8 000</span></div>
+    </div>
+    <div class="nav"><div class="on"><i>▦</i><b>Accueil</b></div><div><i>👛</i><b>Finance</b></div><div><i>📅</i><b>Calendrier</b></div><div><i>✓</i><b>Tâches</b></div><div><i>⚙</i><b>Plus</b></div></div>
+  </div></div>
+</div></div>
+
+<!-- FONCTIONNALITÉS -->
+<section id="fonctions" style="padding-top:110px"><div class="wrap">
+  <div class="sec-t"><span class="kicker">Tout-en-un</span><h2>Tout ce qu'il faut pour garder la main</h2><p>Un seul outil pour votre vie personnelle et professionnelle, du premier franc dépensé au dernier rendez-vous de la semaine.</p></div>
+  <div class="grid g3">
+    <div class="card"><div class="ic" style="background:#d1fae5">📊</div><h3>Tableau de bord</h3><p>Votre solde, vos revenus et vos dépenses du mois d'un coup d'œil, avec l'historique de vos dernières opérations.</p></div>
+    <div class="card"><div class="ic" style="background:#fef3c7">💸</div><h3>Dépenses &amp; revenus</h3><p>Enregistrez chaque opération en quelques secondes, classez-les par catégorie et suivez d'où vient l'argent que vous dépensez.</p></div>
+    <div class="card"><div class="ic" style="background:#fee2e2">🎯</div><h3>Budgets &amp; alertes</h3><p>Fixez un budget par catégorie et suivez-le en couleur. Awix vous alerte dès qu'un budget est dépassé, avec un suivi mensuel ou sur la période de votre choix.</p></div>
+    <div class="card"><div class="ic" style="background:#dbeafe">📅</div><h3>Calendrier &amp; rendez-vous</h3><p>Planifiez vos rendez-vous avec rappel. Awix détecte automatiquement les chevauchements d'horaires pour éviter les doubles réservations.</p></div>
+    <div class="card"><div class="ic" style="background:#ede9fe">✅</div><h3>Tâches &amp; sous-tâches</h3><p>Priorités, échéances, sous-tâches, récurrence : une to-do list sérieuse, qui vous signale ce qui est en retard.</p></div>
+    <div class="card"><div class="ic" style="background:#cffafe">🔁</div><h3>Rendez-vous et tâches récurrents</h3><p>Réunion hebdomadaire, échéance mensuelle : programmez une fois, Awix s'occupe de la répétition.</p></div>
+    <div class="card"><div class="ic" style="background:#fce7f3">📈</div><h3>Aperçu par période</h3><p>Jour, semaine, mois, trimestre, année ou dates personnalisées : tous vos totaux sur la période de votre choix.</p></div>
+    <div class="card"><div class="ic" style="background:#e0e7ff">📄</div><h3>Rapports PDF, Excel, CSV</h3><p>Exportez vos finances, votre agenda et vos tâches, puis partagez-les par e-mail ou WhatsApp en un geste.</p></div>
+    <div class="card"><div class="ic" style="background:#fef9c3">🔔</div><h3>Notifications utiles</h3><p>Rappels de rendez-vous et de tâches, alerte de dépassement de budget : sans internet, directement sur votre téléphone.</p></div>
+    <div class="card"><div class="ic" style="background:#fecaca">🔐</div><h3>Verrouillage PIN &amp; biométrie</h3><p>Un code PIN et votre empreinte ou votre visage protègent l'accès à vos données financières.</p></div>
+    <div class="card"><div class="ic" style="background:#dcfce7">☁️</div><h3>Sauvegarde Google Drive</h3><p>En option, sauvegardez vos données dans votre Drive, automatiquement, et restaurez-les sur un nouveau téléphone.</p></div>
+    <div class="card"><div class="ic" style="background:#f1f5f9">🌗</div><h3>Thème clair ou sombre</h3><p>Une interface moderne et agréable de jour comme de nuit, avec votre devise : F CFA, XOF, EUR, USD ou GBP.</p></div>
+  </div>
+</div></section>
+
+<!-- APERÇU -->
+<section class="alt" id="apercu"><div class="wrap">
+  <div class="sec-t"><span class="kicker">Aperçu</span><h2>Une interface claire, pensée pour le quotidien</h2><p>Faites défiler pour parcourir les écrans principaux.</p></div>
+  <div class="gallery">
+
+    <figure><div class="ph"><div class="scr">
+      <div class="sb"><span>9:41</span><span>●●● ▮</span></div><div class="ttl">Finance</div>
+      <div class="body">
+        <div class="sect">Dépenses par catégorie</div>
+        <div class="bg"><div class="h"><span>🍽️ Nourriture</span><span>92 000</span></div><div class="bar"><i style="width:68%;background:#f59e0b"></i></div></div>
+        <div class="bg"><div class="h"><span>🏠 Logement</span><span>75 000</span></div><div class="bar"><i style="width:56%;background:#0f172a"></i></div></div>
+        <div class="bg"><div class="h"><span>🚗 Transport</span><span>38 500</span></div><div class="bar"><i style="width:30%;background:#3b82f6"></i></div></div>
+        <div class="bg"><div class="h"><span>📺 Abonnements</span><span>22 000</span></div><div class="bar"><i style="width:18%;background:#6366f1"></i></div></div>
+        <div class="btnp">+ Ajouter une dépense</div>
+      </div>
+      <div class="nav"><div><i>▦</i><b>Accueil</b></div><div class="on"><i>👛</i><b>Finance</b></div><div><i>📅</i><b>Calendrier</b></div><div><i>✓</i><b>Tâches</b></div><div><i>⚙</i><b>Plus</b></div></div>
+    </div></div><figcaption>Finance<small>Dépenses et revenus par catégorie</small></figcaption></figure>
+
+    <figure><div class="ph"><div class="scr">
+      <div class="sb"><span>9:41</span><span>●●● ▮</span></div><div class="ttl">Budgets</div>
+      <div class="body">
+        <div class="bg"><div class="h"><span>🍽️ Nourriture</span><span class="neg">104 %</span></div><small>104 000 / 100 000 F CFA</small><div class="bar"><i style="width:100%;background:#ef4444"></i></div></div>
+        <div class="bg"><div class="h"><span>🚗 Transport</span><span style="color:#f59e0b;font-weight:700">78 %</span></div><small>39 000 / 50 000 F CFA</small><div class="bar"><i style="width:78%;background:#f59e0b"></i></div></div>
+        <div class="bg"><div class="h"><span>🎮 Loisirs</span><span class="pos">34 %</span></div><small>17 000 / 50 000 F CFA</small><div class="bar"><i style="width:34%;background:#10b981"></i></div></div>
+        <div class="bg" style="background:#fef2f2"><b style="color:#b91c1c">⚠ Budget dépassé</b><br><small style="color:#b91c1c">Vous avez dépassé le budget « Nourriture ».</small></div>
+      </div>
+      <div class="nav"><div><i>▦</i><b>Accueil</b></div><div><i>👛</i><b>Finance</b></div><div><i>📅</i><b>Calendrier</b></div><div><i>✓</i><b>Tâches</b></div><div class="on"><i>⚙</i><b>Plus</b></div></div>
+    </div></div><figcaption>Budgets<small>Suivi en couleur et alerte de dépassement</small></figcaption></figure>
+
+    <figure><div class="ph"><div class="scr">
+      <div class="sb"><span>9:41</span><span>●●● ▮</span></div><div class="ttl">Calendrier</div>
+      <div class="body">
+        <div style="font-weight:700;text-align:center;margin-bottom:4px">Décembre 2026</div>
+        <div class="cal"><span class="wd">L</span><span class="wd">M</span><span class="wd">M</span><span class="wd">J</span><span class="wd">V</span><span class="wd">S</span><span class="wd">D</span>
+          <span>30</span><span>1</span><span class="ev">2</span><span>3</span><span class="tod">4</span><span>5</span><span>6</span>
+          <span class="ev">7</span><span>8</span><span>9</span><span class="ev">10</span><span>11</span><span>12</span><span>13</span></div>
+        <div class="sect">Aujourd'hui</div>
+        <div class="li"><div class="d" style="background:#dbeafe">👥</div><div class="t"><b>Réunion client</b><span>10:00 – 11:00 · Bureau</span></div><span class="tag" style="background:#fee2e2;color:#b91c1c">Haute</span></div>
+        <div class="li"><div class="d" style="background:#d1fae5">☕</div><div class="t"><b>Déjeuner partenaire</b><span>13:00 – 14:00</span></div><span class="tag" style="background:#e5e7eb;color:#374151">Normale</span></div>
+      </div>
+      <div class="nav"><div><i>▦</i><b>Accueil</b></div><div><i>👛</i><b>Finance</b></div><div class="on"><i>📅</i><b>Calendrier</b></div><div><i>✓</i><b>Tâches</b></div><div><i>⚙</i><b>Plus</b></div></div>
+    </div></div><figcaption>Calendrier<small>Rendez-vous et détection de conflits</small></figcaption></figure>
+
+    <figure><div class="ph"><div class="scr">
+      <div class="sb"><span>9:41</span><span>●●● ▮</span></div><div class="ttl">Tâches</div>
+      <div class="body">
+        <div class="sect">À faire</div>
+        <div class="li"><div class="chk"></div><div class="t"><b>Envoyer le devis</b><span>Aujourd'hui · 2 sous-tâches</span></div><span class="tag" style="background:#fee2e2;color:#b91c1c">Haute</span></div>
+        <div class="li"><div class="chk"></div><div class="t"><b>Payer la facture d'électricité</b><span>Demain</span></div><span class="tag" style="background:#fef3c7;color:#92400e">Moyenne</span></div>
+        <div class="li" style="border:1px solid #fecaca"><div class="chk"></div><div class="t"><b>Appeler le fournisseur</b><span style="color:#ef4444">En retard · hier</span></div></div>
+        <div class="sect">Terminées</div>
+        <div class="li" style="opacity:.6"><div class="chk ok">✓</div><div class="t"><b style="text-decoration:line-through">Mettre à jour le budget</b><span>Hier</span></div></div>
+      </div>
+      <div class="nav"><div><i>▦</i><b>Accueil</b></div><div><i>👛</i><b>Finance</b></div><div><i>📅</i><b>Calendrier</b></div><div class="on"><i>✓</i><b>Tâches</b></div><div><i>⚙</i><b>Plus</b></div></div>
+    </div></div><figcaption>Tâches<small>Priorités, échéances, retards</small></figcaption></figure>
+
+    <figure><div class="ph"><div class="scr">
+      <div class="sb"><span>9:41</span><span>●●● ▮</span></div><div class="ttl">Rapports</div>
+      <div class="body">
+        <div class="sect">Période</div>
+        <div class="bg"><div class="h"><span>Ce mois-ci</span><span>1 – 31 déc.</span></div></div>
+        <div class="sect">Contenu</div>
+        <div class="li"><div class="d" style="background:#d1fae5">💰</div><div class="t"><b>Finances</b><span>Dépenses, revenus, solde</span></div><div class="sw"></div></div>
+        <div class="li"><div class="d" style="background:#dbeafe">📅</div><div class="t"><b>Agenda</b><span>Rendez-vous</span></div><div class="sw"></div></div>
+        <div class="li"><div class="d" style="background:#ede9fe">✅</div><div class="t"><b>Tâches</b><span>Statuts et échéances</span></div><div class="sw"></div></div>
+        <div class="row2" style="margin-top:6px"><div class="btnp" style="flex:1">PDF</div><div class="btnp" style="flex:1;background:#3b82f6">Excel</div><div class="btnp" style="flex:1;background:#6366f1">CSV</div></div>
+      </div>
+      <div class="nav"><div><i>▦</i><b>Accueil</b></div><div><i>👛</i><b>Finance</b></div><div><i>📅</i><b>Calendrier</b></div><div><i>✓</i><b>Tâches</b></div><div class="on"><i>⚙</i><b>Plus</b></div></div>
+    </div></div><figcaption>Rapports<small>Export PDF, Excel et CSV</small></figcaption></figure>
+
+    <figure><div class="ph"><div class="scr">
+      <div class="sb"><span>9:41</span><span>●●● ▮</span></div><div class="ttl">Paramètres</div>
+      <div class="body">
+        <div class="hd" style="text-align:center"><div style="width:44px;height:44px;border-radius:50%;background:#fff;color:#059669;font-weight:700;font-size:16px;display:grid;place-items:center;margin:0 auto 6px">JF</div><b>Joseph FRI</b></div>
+        <div class="sect">Sécurité</div>
+        <div class="li"><div class="d" style="background:#fee2e2">🔒</div><div class="t"><b>Code PIN</b><span>Protège l'application</span></div><div class="sw"></div></div>
+        <div class="li"><div class="d" style="background:#ede9fe">👆</div><div class="t"><b>Biométrie</b><span>Empreinte ou visage</span></div><div class="sw"></div></div>
+        <div class="sect">Synchronisation</div>
+        <div class="li"><div class="d" style="background:#dcfce7">☁️</div><div class="t"><b>Sauvegarde automatique</b><span>Google Drive</span></div><div class="sw"></div></div>
+      </div>
+      <div class="nav"><div><i>▦</i><b>Accueil</b></div><div><i>👛</i><b>Finance</b></div><div><i>📅</i><b>Calendrier</b></div><div><i>✓</i><b>Tâches</b></div><div class="on"><i>⚙</i><b>Plus</b></div></div>
+    </div></div><figcaption>Paramètres<small>Profil, sécurité, sauvegarde</small></figcaption></figure>
+
+  </div>
+  <p class="note">Aperçus illustratifs de l'interface, avec des données d'exemple.</p>
+</div></section>
+
+<!-- POURQUOI -->
+<section class="why" id="pourquoi"><div class="wrap">
+  <div class="sec-t"><span class="kicker">Pourquoi Awix</span><h2>Parce que ce qui n'est pas suivi se perd</h2><p>Un argent qui file sans explication, un rendez-vous oublié, une tâche qui traîne : le désordre coûte cher, en argent comme en temps. Awix remet de l'ordre, simplement.</p></div>
+  <div class="grid g3">
+    <div class="card"><div class="ic" style="background:#064e3b">🧭</div><h3>Vous savez où va votre argent</h3><p>Plus de « je ne sais pas où est passé mon salaire ». Chaque dépense a une catégorie, chaque revenu une source.</p></div>
+    <div class="card"><div class="ic" style="background:#064e3b">🛑</div><h3>Vous évitez les mauvaises surprises</h3><p>Awix vous alerte dès qu'un budget est dépassé et vous montre où vous en êtes en cours de mois. Vous gardez le contrôle.</p></div>
+    <div class="card"><div class="ic" style="background:#064e3b">⏱️</div><h3>Vous gagnez du temps</h3><p>Finances, agenda et tâches dans une seule application : fini de jongler entre carnet, tableur et calendrier.</p></div>
+    <div class="card"><div class="ic" style="background:#064e3b">🛡️</div><h3>Vos données restent chez vous</h3><p>Pas de compte obligatoire, pas de serveur qui collecte vos informations. Tout est stocké sur votre téléphone, protégé par PIN et biométrie.</p></div>
+    <div class="card"><div class="ic" style="background:#064e3b">📴</div><h3>Ça marche partout, même sans réseau</h3><p>Awix fonctionne entièrement hors ligne : réseau instable, forfait épuisé ou zone blanche, vous continuez à tout saisir.</p></div>
+    <div class="card"><div class="ic" style="background:#064e3b">🌍</div><h3>Pensée pour votre réalité</h3><p>F CFA par défaut, interface en français, et des catégories adaptées : famille, business, abonnements, freelance.</p></div>
+  </div>
+  <p class="quote">« Ce qu'on ne mesure pas, on ne peut pas l'améliorer. Awix vous donne enfin une vision claire, au jour le jour. »</p>
+</div></section>
+
+<!-- COMMENT -->
+<section><div class="wrap two">
+  <div>
+    <span class="kicker">Simple</span><h2 style="font-size:clamp(26px,3.6vw,36px);margin:0 0 26px;color:#0f172a">Prêt en quelques minutes</h2>
+    <div class="steps">
+      <div class="step"><h3>Installez et sécurisez</h3><p>Choisissez votre devise, ajoutez un code PIN et, si vous le souhaitez, votre empreinte.</p></div>
+      <div class="step"><h3>Saisissez vos opérations</h3><p>Ajoutez dépenses, revenus, rendez-vous et tâches. Les catégories les plus courantes sont déjà prêtes.</p></div>
+      <div class="step"><h3>Pilotez et sauvegardez</h3><p>Suivez vos budgets, exportez vos rapports et activez la sauvegarde Google Drive pour ne jamais rien perdre.</p></div>
+    </div>
+  </div>
+  <div class="card" style="background:linear-gradient(135deg,#ecfdf5,#fff);border:1px solid #a7f3d0">
+    <h3 style="font-size:20px">🔐 Confidentialité d'abord</h3>
+    <p style="margin-top:8px">Awix ne vend rien, ne partage rien et n'affiche aucune publicité. La sauvegarde Google Drive est facultative et se limite à un dossier privé de l'application : Awix n'a accès à aucun autre de vos fichiers.</p>
+    <p style="margin-top:12px"><a href="privacy.html"><b>Lire la politique de confidentialité →</b></a></p>
+  </div>
+</div></section>
+
+<!-- FAQ -->
+<section class="alt" id="faq"><div class="wrap" style="max-width:780px">
+  <div class="sec-t"><span class="kicker">Questions</span><h2>Vous vous demandez…</h2></div>
+  <details><summary>Faut-il créer un compte ?</summary><p>Non. Awix fonctionne directement après l'installation. Le compte Google n'est utile que si vous voulez la sauvegarde sur Drive.</p></details>
+  <details><summary>Awix fonctionne-t-elle sans internet ?</summary><p>Oui, entièrement. Internet n'est nécessaire que pour envoyer ou récupérer une sauvegarde sur Google Drive.</p></details>
+  <details><summary>Où sont stockées mes données ?</summary><p>Sur votre téléphone. Si vous activez la sauvegarde, une copie est placée dans le dossier privé d'Awix sur votre propre Google Drive.</p></details>
+  <details><summary>Que se passe-t-il si je change de téléphone ?</summary><p>Installez Awix et connectez le même compte Google : l'application détecte votre sauvegarde et propose de la restaurer.</p></details>
+  <details><summary>Puis-je protéger l'application ?</summary><p>Oui : code PIN à 4 chiffres, et empreinte digitale ou reconnaissance faciale selon votre téléphone.</p></details>
+  <details><summary>Quelles devises sont disponibles ?</summary><p>F CFA (par défaut), XOF, EUR, USD et GBP.</p></details>
+  <details><summary>Sur quels appareils ?</summary><p>Awix est conçue pour les téléphones Android.</p></details>
+</div></section>
+
+<!-- CONTACT -->
+<section class="cta" id="contact"><div class="wrap">
+  <h2>Envie d'essayer Awix ?</h2>
+  <p>Contactez-moi pour recevoir l'application. Et si vous avez un projet digital (application mobile, site web, données, IA), je suis disponible pour en discuter.</p>
+  <div class="btns">
+    <a class="btn p" href="mailto:mfrijoseph@gmail.com?subject=Awix">✉️ Écrire par e-mail</a>
+    <a class="btn s" href="https://www.linkedin.com/in/mfrijoseph/">LinkedIn</a>
+    <a class="btn s" href="https://www.facebook.com/mfrijoseph">Facebook</a>
+  </div>
+</div></section>
+
+<footer>
+  <p><b style="color:#fff">Awix</b> · Conçue par Joseph FRI – Dev, Intégrateur de Solutions digitales | DBA • Data • IA</p>
+  <p><a href="privacy.html">Confidentialité</a>·<a href="terms.html">Conditions d'utilisation</a>·<a href="mailto:mfrijoseph@gmail.com">mfrijoseph@gmail.com</a></p>
+  <p>© 2026 Awix</p>
+</footer>
+</body>
+</html>
