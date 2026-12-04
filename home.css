@@ -89,3 +89,40 @@ summary{cursor:pointer;font-weight:600;color:var(--d)}details p{margin:10px 0 0;
 .cta .btns{justify-content:center;margin:0}
 footer{background:#0b1220;color:#94a3b8;text-align:center;padding:34px 20px;font-size:14px}
 footer a{color:#cbd5e1;margin:0 8px}
+
+/* boutons des stores */
+.stores{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:18px}
+.store{display:flex;align-items:center;gap:10px;background:#000;color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.35);border-radius:12px;padding:8px 18px 8px 14px;transition:transform .15s}
+.store:hover{transform:translateY(-2px)}
+.store span{display:flex;flex-direction:column;line-height:1.15;text-align:left}.store small{font-size:10.5px;opacity:.85}.store b{font-size:17px;font-weight:600}
+/* tableau de bord */
+.dash{background:#fff;border-radius:24px;padding:22px;box-shadow:0 14px 40px rgba(15,23,42,.1);border:1px solid #e7eaf0;max-width:980px;margin:0 auto}
+.dash-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
+.dash-top b{font-size:20px;color:var(--d);display:block}.dash-top small{color:var(--m)}
+.chip{background:#d1fae5;color:var(--d2);font-weight:700;font-size:13px;padding:5px 12px;border-radius:99px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}
+@media(max-width:760px){.kpis{grid-template-columns:repeat(2,1fr)}}
+.kpi{background:var(--bg);border-radius:16px;padding:14px}.kpi small{color:var(--m);font-size:13px}.kpi b{display:block;font-size:24px;color:var(--d);margin:2px 0}
+.kpi span{font-size:12px;color:var(--m)}.kpi.k1{background:linear-gradient(135deg,#0f172a,#065f46 60%,#10b981);color:#fff}.kpi.k1 small,.kpi.k1 b,.kpi.k1 span{color:#fff}.kpi.k1 .pos{color:#a7f3d0}
+.dash-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:14px}
+.dash-grid .panel:last-child{grid-column:1/-1}
+@media(max-width:760px){.dash-grid{grid-template-columns:1fr}}
+.panel{background:#fff;border:1px solid #eef0f4;border-radius:16px;padding:16px}
+.panel h4{margin:0 0 12px;font-size:15px;color:var(--d)}
+.chart{display:flex;gap:10px;align-items:flex-end;height:170px}
+.chart .col{flex:1;display:flex;flex-direction:column;align-items:center;height:100%}
+.chart .col>div{flex:1;display:flex;align-items:flex-end;gap:4px;width:100%;justify-content:center}
+.chart i{display:block;width:34%;max-width:22px;border-radius:6px 6px 0 0}
+i.in{background:#10b981}i.out{background:#f59e0b}
+.chart small{color:var(--m);font-size:11px;margin-top:6px}
+.legend{display:flex;gap:16px;margin-top:10px;font-size:12px;color:var(--m)}.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.donut-wrap{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.donut{width:130px;height:130px;border-radius:50%;background:conic-gradient(#f59e0b 0 34%,#0f172a 34% 62%,#3b82f6 62% 76%,#6366f1 76% 84%,#cbd5e1 84% 100%);display:grid;place-items:center;position:relative;flex:0 0 auto}
+.donut:before{content:"";position:absolute;inset:22px;background:#fff;border-radius:50%}
+.donut b,.donut small{position:relative;z-index:1;text-align:center;line-height:1.1}.donut b{font-size:15px;color:var(--d);margin-top:20px}.donut small{color:var(--m);font-size:11px;margin-top:-34px}
+.dl{list-style:none;margin:0;padding:0;flex:1;min-width:140px}.dl li{display:flex;align-items:center;gap:8px;font-size:13px;margin-bottom:6px;color:var(--t)}.dl li i{width:10px;height:10px;border-radius:3px}.dl li b{margin-left:auto}
+.td{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid #f1f3f6;font-size:14px}.td:last-child{border:0}
+.tag{font-size:11px;padding:3px 8px;border-radius:99px;font-weight:700}
+/* retour en haut */
+#toTop{position:fixed;right:22px;bottom:22px;width:48px;height:48px;border-radius:50%;border:0;cursor:pointer;background:linear-gradient(135deg,#10b981,#059669);color:#fff;display:grid;place-items:center;box-shadow:0 8px 22px rgba(5,150,105,.45);opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .25s,transform .25s,visibility .25s;z-index:30}
+#toTop.show{opacity:1;visibility:visible;transform:none}#toTop:hover{filter:brightness(1.1)}
